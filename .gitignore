@@ -1,0 +1,6 @@
+/lib/
+/target/
+/data/
+.idea/
+.vscode/
+*.iml
